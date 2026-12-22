@@ -75,6 +75,9 @@ func TestGraph(t *testing.T) {
 		if ansi.StringWidth(l) != 40 {
 			t.Errorf("%q is not 40 wide", l)
 		}
+		if strings.ContainsRune(l, 0x2800) {
+			t.Errorf("%q has an empty braille character", l)
+		}
 	}
 	if len(lines) != 8 || !strings.Contains(lines[1], "40.0%") {
 		t.Error(lines)

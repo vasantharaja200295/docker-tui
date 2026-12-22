@@ -358,6 +358,9 @@ func (g graph) draw(samples []sample, w, h int) []string {
 					}
 				}
 			}
+			if char == 0x2800 {
+				char = ' ' // some terminals give the empty braille character no width, and the line moves to the left
+			}
 			b.WriteRune(char)
 		}
 		lines = append(lines, fg(theme.faint).Render(fmt.Sprintf("%*s ", graphLabel-1, text))+fg(g.color).Render(b.String()))
