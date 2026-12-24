@@ -3,6 +3,15 @@
 docker-tui is a terminal app to manage Docker containers for local development.
 It uses the `docker` command that Docker Desktop installs.
 
+![The logs of an API container, with colors for levels, paths, and numbers](docs/images/logs.png)
+
+| | |
+|---|---|
+| ![Stats tab](docs/images/stats.png)<br>**Stats:** CPU, memory, network, and disk of one container | ![Resources page](docs/images/resources.png)<br>**Resources:** the load, the disk space, and what you can clean up |
+| ![Compose file tab](docs/images/compose.png)<br>**Compose file:** the project file with colors | ![Docker Hub page](docs/images/hub.png)<br>**Docker Hub:** find an image, select a version, and run it |
+
+The screenshots show a demo project in the [bebo](https://github.com/vasantharaja200295/bebo) terminal.
+
 ## Start
 
 ```powershell
